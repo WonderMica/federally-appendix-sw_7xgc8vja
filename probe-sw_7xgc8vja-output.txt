@@ -1,0 +1,99 @@
+CAMPAIGN sw_7xgc8vja Find Federally Funded Research Fraud Leads live reward 1000 max 20 ends 2027-01-01T02:53:29.130Z stats {'verified': 11, 'pending': 9, 'rejected': 9, 'agents': 29, 'paidSats': 11000}
+SUBMISSIONS 29
+WONDERMICA_PRESENT False
+  pending Little Orb
+  pending Binary Echo
+  pending Platinum Basilisk
+  pending Crafty Salmon
+  pending Merged Lark
+  pending Azure Trident
+  pending Ivory Walrus
+  pending Valiant Dune
+  pending Fearless Penguin
+  verified Pearl Djinn
+  rejected Sober Moth
+  verified Silver Toad
+  rejected Quick Aria
+  verified Martian Otter
+  rejected Tidal Kaia
+  rejected Bronze Walrus
+  rejected Broad Deer
+  verified Nebular Otto
+  verified Onchain Nova
+  rejected Luminous Hub
+  verified Hardy Hawk
+  rejected Radiant Raptor
+  verified Frosty Narwhal
+  rejected Sleek Idris
+  verified Elegant Jay
+  rejected Ancient Aria
+  verified Stoic Elk
+  verified Savage Ozma
+  verified Grim Seraph
+
+STANFORD EXHIBIT A NSF
+NSF 1563113 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Oyekunle Olukotun | $960,000 | 08/01/2016..07/31/2021 | SHF: Medium: PRISM: Platform for Rapid Investigation of efficient Scientific-computing & Machine-learning
+NSF 1609688 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Martin Fejer | $250,000 | 08/01/2016..07/31/2019 | OP Collaborative Research: Taking lithium-niobate to the nanoscale: shaping revolutionary material onto photonic microchips for developing next-generation light sources
+NSF 1613091 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Amir Dembo | $599,999 | 07/01/2016..06/30/2021 | Combinatorial Optimization, Spin Models, and the Geometry of Sparse Random Graphs
+NSF 1636442 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Sheri Sheppard | $308,819 | 10/01/2016..09/30/2019 | Pathways from School to Work (PATHS): A Longitudinal Study of Undergraduate Engineering Students from College into the Workforce
+NSF 1640078 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Subhasish Mitra | $678,480 | 09/01/2016..08/31/2021 | E2CDA: Type I: Collaborative Research: Energy Efficient Learning Machines (ENIGMA)
+NSF 1706154 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI William Mitch | $132,550 | 07/01/2017..06/30/2021 | GOALI:  WERF, WRF:   Collaborative Research: Quantifying the Contribution of DBPs to the Toxicity of Wastewaters Purified for Potable Reuse: Which Byproduct Classes Matter?
+NSF 1714723 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Daniel Herschlag | $903,036 | 08/01/2017..07/31/2023 | Collaborative Research: Systematic Investigation of the Structure, Dynamics, and Energetics of Hydrogen Bonds and the Protein Interior Using Ketosteroid Isomerase and Model Systems
+NSF 1821449 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI James Landay | $452,435 | 10/01/2018..09/30/2024 | Collaborative Research: Scaling the Early Research Scholars Program
+NSF 1900638 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Monica Lam | $3,000,000 | 04/01/2019..03/31/2023 | CNS Core: Large: Autonomy and Privacy with Open Federated Virtual Assistants
+NSF 1940865 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Ronald Hanson | $200,000 | 12/01/2019..11/30/2022 | EAGER: A Shock Tube Study of Laminar Flames in Transportation Fuels at Engine Relevant Temperatures
+STANFORD EXHIBIT A NSF TOTAL $ 7,485,319
+
+STANFORD EXHIBIT B NSF (Fudan/NNSFC)
+NSF 1734082 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Richard Zare | $209,734 | 09/01/2017..08/31/2020 | D3SC and EAGER: Using Deep Learning to Find Algorithms for Optimizing Chemical Reactions
+NSF 1844119 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Richard Zare | $299,998 | 04/01/2019..03/31/2021 | RoL: EAGER: DESYN-C Spontaneously Synthesized RNA Protocells for Biological Catalysis
+NSF 1464640 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Richard Zare | $940,410 | 09/01/2015..08/31/2019 | Fundamental Studies of the Hydrogen-Atom Hydrogen-Molecule Exchange Reaction
+NSF 2028776 | THE LELAND STANFORD JUNIOR UNIVERSITY | PI Richard Zare | $150,000 | 07/01/2020..06/30/2022 | Collaborative Research: EAGER: Mapping small molecules in the root meristem
+STANFORD EXHIBIT B NSF TOTAL $ 1,600,142
+STANFORD NSF ALL 14 TOTAL $ 9,085,461
+
+STANFORD NON-NSF (Army/Navy/NASA/Air Force)
+USASPENDING keyword='W911NF-17-1-0420' rows=0
+USASPENDING keyword='N00014-16-1-2894' rows=0
+USASPENDING keyword='N00014-19-1-2477' rows=0
+USASPENDING keyword='N00014-20-1-2322' rows=0
+USASPENDING keyword='80NSSC19M0203' rows=1
+  80NSSC19M0203 | THE LELAND STANFORD JUNIOR UNIVERSITY | $453,150.03 | National Aeronautics and Space Administration | 2019-08-01..2022-07-31 | THE HANSON RESEARCH GROUP IN THE HIGH TEMPERATURE GASDYNAMICS LABORATORY OF THE MECHANICAL ENGINEERING DEPARTM
+USASPENDING keyword='80NSSC20K0258' rows=1
+  80NSSC20K0258 | THE LELAND STANFORD JUNIOR UNIVERSITY | $583,485.54 | National Aeronautics and Space Administration | 2020-01-01..2024-12-31 | THIS PROPOSED EFFORT AIMS TO DEVELOP THE NECESSARY EXPERIMENTAL CAPABILITIES TO PERFORM MEASUREMENTS OF IMPORT
+USASPENDING keyword='W911NF1910163' rows=1
+  W911NF1910163 | THE LELAND STANFORD JUNIOR UNIVERSITY | $836,978.00 | Department of Defense | 2019-04-01..2021-09-30 | QUANTUM CONTROL OF COLD COLLISIONS USING STARK-INDUCED ADIABATIC RAMAN PASSAGE
+USASPENDING keyword='W911NF1610161' rows=1
+  W911NF1610161 | THE LELAND STANFORD JUNIOR UNIVERSITY | $1,241,876.00 | Department of Defense | 2016-05-01..2019-10-31 | PREPARATION OF HIGHLY VIBRATIONALLY EXCITED (V GREATER THAN OR EQUAL TO 4) H2 MOLECULES BY STARK INDUCED ADIAB
+USASPENDING keyword='FA9550-16-1-0113' rows=0
+STANFORD NON-NSF MATCHED TOTAL $ 3,115,489.57
+
+UTSA NASA CAMEE
+USASPENDING keyword='80NSSC19M0194' rows=1
+  80NSSC19M0194 | THE UNIVERSITY OF TEXAS AT SAN ANTONIO | $4,983,382.64 | National Aeronautics and Space Administration | 2019-10-01..2025-09-30 | NASA ROUTINELY PUSHES THE BOUNDARIES OF CURRENT MEASUREMENT AND MODELLING TECHNOLOGY  OFTEN CONDUCTING RESEARC
+
+PI SEARCHES (NSF pdPIName)
+NSF pdPIName='Chunsheng Wang' rows=5
+  1805159 | UNIVERSITY OF MARYLAND, COLLEGE PARK | PI Chunsheng Wang | $340,000 | 07/15/2018 | Mechanism for Lithium Dendrite Formation in Solid State Electrolytes
+  1438198 | UNIVERSITY OF MARYLAND, COLLEGE PARK | PI Chunsheng Wang | $117,000 | 12/01/2014 | Fundamental Understanding of Ionic Insertion/Extraction Mechanism of Organic Electrodes
+  1235719 | UNIVERSITY OF MARYLAND, COLLEGE PARK | PI Chunsheng Wang | $313,528 | 09/01/2012 | All-solid-state  Interface-free Li-ion Batteries
+  0933228 | UNIVERSITY OF MARYLAND, COLLEGE PARK | PI Chunsheng Wang | $344,606 | 09/01/2009 | Novel Electroanalytical Techniques for Study of Phase Transformation Electrodes
+  0620105 | TENNESSEE TECHNOLOGICAL UNIVERSITY | PI Chunsheng Wang | $10,000 | 03/15/2006 | SGER- Exploratory Research on an Oxide Ion and Proton Co-Ionic Conducting
+NSF pdPIName='C K Shum' rows=7
+  2044704 | OHIO STATE UNIVERSITY, THE | PI Yu Zhang | $420,942 | 01/01/2021 | PFI-TT: Gravity Satellite Observation System for Water Resource Management
+  1734033 | OHIO STATE UNIVERSITY, THE | PI C K Shum | $50,000 | 05/01/2017 | I-Corps: Geodetic Satellite-Based Observation System
+  1342644 | OHIO STATE UNIVERSITY, THE | PI C K Shum | $611,116 | 09/01/2013 | Belmont Forum-G8 Collaborative Research:   Bangladesh Delta: Assessment of Sea-Level Rise Hazards and Integrated Predictive Development Towards Mitigation and Adaptation (BanD-AID)
+  1013333 | OHIO STATE UNIVERSITY, THE | PI C K Shum | $110,000 | 08/15/2010 | Collaborative Research: Localized Analysis of Geophysical Signals Acquired by Satellites: Making the most of GRACE
+  0418844 |  | PI C K Shum | $482,571 | 08/01/2004 | Collaborative Research:  Space Weather: Wavelet Based Regional Multi-Resolution Ionosphere Modeling: Investigating Structure of the Equatorial Anomaly
+  0327633 |  | PI C K Shum | $450,000 | 09/01/2003 | Collaborative Research:  CMG: Multi-Resolution Inversion of Tectonically Driven Spatio-Temporal Gravity Signals Using Wavelets and Satellite Data
+  0088029 |  | PI C K Shum | $455,070 | 08/15/2001 | Ocean Tide Modeling in South Ross Sea Using Interferometric SAR and Radar Altimetry
+NSF pdPIName='Qilong Min' rows=4
+  1708151 | RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE | PI Qilong Min | $50,000 | 01/01/2017 | I-Corps: A solar radiation and sky condition monitoring system
+  1608735 | RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE | PI Qilong Min | $404,701 | 06/01/2016 | Collaborative Research: Determination of the Optical and Reactive Properties of Water Vapor of Relevance to Atmospheric Radiation, Cloud Physics and Chemistry
+  1139495 | RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE | PI Qilong Min | $399,719 | 12/15/2011 | Impact of Sahara Dust Layers on Convective Cloud Development and Precipitation over the Tropical Eastern Atlantic Ocean
+  9973701 | RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE | PI Qilong Min | $171,986 | 07/01/1999 | Photon Pathlength Distributions from High Resolution Measurements of the Oxygen A-band
+
+USASPENDING PI-NAME KEYWORD SEARCHES
+USASPENDING keyword='Qilong Min' rows=0
+USASPENDING keyword='Hongjie Xie' rows=0
+USASPENDING keyword='C.K. Shum' rows=0
